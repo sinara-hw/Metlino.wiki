@@ -33,6 +33,8 @@ PDF with schematics for the latest release is available [here](https://github.co
 * FMC DP: 4/5 TX/RX pairs (MGT 227, MGT 228/3) *see note below*
 * Ethernet: 1 TX/RX pair (MGT 228/3) *see note below*
 
+*FMC DP4 is mutually exclusive with MGT-based ethernet. If DP4 is to be routed to MGT, RGMII phy based Ethernet must be used.*
+
 ## MCH Stack
 
 The standard MicroTCA backplane has a many-to-one topology with a MicroTCA Carrier Hub (MCH) that sits at the center. The MCH connects to the backplane via four edge-connect sockets (tongues). Metlino occupies MCH tongues 3 & 4. To assemble Metlino on top of the NAT [NAT-MCH-Base12-GbE](http://www.nateurope.com/products/NAT-MCH.html) a simple separating board filling tongue slot 2 is required. All three boards assembled have a single panel (in production) and act as a single device.
