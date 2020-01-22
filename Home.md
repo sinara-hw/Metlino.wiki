@@ -33,7 +33,7 @@ PDF with schematics for the latest release is available [here](https://github.co
 * FMC DP: 4/5 TX/RX pairs (MGT 227, MGT 228/3) *see note below*
 * Ethernet: 1 TX/RX pair (MGT 228/3) *see note below*
 
-*FMC DP4 is mutually exclusive with MGT-based ethernet. If DP4 is to be routed to MGT, RGMII phy based Ethernet must be used.*
+*FMC DP4 is mutually exclusive with MGT-based Ethernet. If DP4 is to be routed to MGT, RGMII phy based Ethernet must be used.*
 
 ## MCH Stack
 
