@@ -1,10 +1,10 @@
 # Metlino uTCA MCH
 
-![Metlino assambled on top of the N.A.T. MCH](img/Metlino_with_MCH.png)
+![Metlino assembled on top of the N.A.T. MCH](img/Metlino_with_MCH.png)
 
-Metlino is an extension for N.A.T. microTCA carrier hub (MCH) optimized for use with [Sinara hardware](https://sinara-hw.github.io/). Together with MCH it serves as the crate master, controlling uTCA peripherals, such as the [Sayma AWG](https://github.com/sinara-hw/meta/wiki/Sayma), [RFSOC-AMC](https://github.com/sinara-hw/RFSOC-AMC/wiki) or [Shuttler](https://github.com/sinara-hw/Shuttler/wiki), in real time by sending ARTIQ DRTIO commands over the crate backplane (MCH Fabric D). It can also control additional ARTIQ peripherals via the SFP and VHDCI connectors on the front panel.
+Metlino is an extension for N.A.T. MicroTCA carrier hub (MCH) optimized for use with [Sinara hardware](https://sinara-hw.github.io/). Together with MCH, it serves as the crate master, controlling uTCA peripherals, such as the [Sayma AWG](https://github.com/sinara-hw/meta/wiki/Sayma), [RFSOC-AMC](https://github.com/sinara-hw/RFSOC-AMC/wiki) or [Shuttler](https://github.com/sinara-hw/Shuttler/wiki), in real-time by sending ARTIQ DRTIO commands over the crate backplane (MCH Fabric D). It can also control additional ARTIQ peripherals via the SFP and VHDCI connectors on the front panel.
 
-Metlino can be used either as the ARTIQ master, or as an ARTIQ DRTIO slave connected to the master via DRTIO. In master mode, it receives commands from the host PC via ethernet, where in slave mode, it receives commands from the ARTIQ master via DRTIO link.
+Metlino can be used either as the ARTIQ master or as an ARTIQ DRTIO slave connected to the master via DRTIO. In master mode, it receives commands from the host PC via ethernet, wherein slave mode, it receives commands from the ARTIQ master via DRTIO link.
 
 Metlino provides 64 LVDS IOs, accessible through 2 VHDCI connectors, as well as 1 FMC LPC. The VHDCIs are compatible with the [VHDCI carrier](https://github.com/sinara-hw/VHDCI_Carrier/wiki) and [Eurocard extension modules](https://github.com/sinara-hw/meta/wiki/EEM) and can be used to drive such EEM like [Sampler](https://github.com/sinara-hw/Sampler/wiki), [Urukul](https://github.com/sinara-hw/Urukul/wiki) or [DIO BNC](https://github.com/sinara-hw/DIO_BNC/wiki).
 
@@ -33,7 +33,7 @@ PDF with schematics for the latest release is available [here](https://github.co
 * FMC DP: 4/5 TX/RX pairs (MGT 227, MGT 228/3) *see note below*
 * Ethernet: 1 TX/RX pair (MGT 228/3) *see note below*
 
-*FMC DP4 is mutually exclusive with MGT-based Ethernet. If DP4 is to be routed to MGT, RGMII phy based Ethernet must be used.*
+*FMC DP4 is mutually exclusive with MGT-based Ethernet. If DP4 is to be routed to MGT, RGMII PHY based Ethernet must be used.*
 
 ## MCH Stack
 
