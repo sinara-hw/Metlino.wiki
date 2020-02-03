@@ -6,9 +6,9 @@
 
 ## 1907180PW0006A0102
 
-* R379, R380, R363, R364 changed to 10k
+* R377, R378, R379, R380, R363, R364 changed to 10k
 
-## 1907180PW0006A0102
+## 1907180PW0006A0103
 
 * EEPROM changed to 2kbit
 * Heatsink milled to fit in NAT-R5 crate
