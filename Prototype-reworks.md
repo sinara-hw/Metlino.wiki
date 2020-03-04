@@ -20,5 +20,5 @@ All boards have these additional modifications with respect to v1.0 schematics:
   * Changed R331 R332 to 0R
   * Removed R110 R111
   * C576 C577 changed to 0R
-* Fixed SDRAM reference - Grounded C346 
+* Fixed SDRAM reference voltage - Grounded C346 
 * Fixed FLASH programming and readout - Removed R13
