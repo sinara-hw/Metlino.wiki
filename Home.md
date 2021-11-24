@@ -2,6 +2,8 @@
 
 ![Metlino assembled on top of the N.A.T. MCH](img/Metlino_with_MCH.png)
 
+Documentation is [here](https://sayma-metlino-documentation.readthedocs.io/en/latest/metlino/index.html).
+
 Metlino is an extension for N.A.T. MicroTCA carrier hub (MCH) optimized for use with [Sinara hardware](https://sinara-hw.github.io/). Together with MCH, it serves as the crate master, controlling uTCA peripherals, such as the [Sayma AWG](https://github.com/sinara-hw/meta/wiki/Sayma), [RFSOC-AMC](https://github.com/sinara-hw/RFSOC-AMC/wiki) or [Shuttler](https://github.com/sinara-hw/Shuttler/wiki), in real-time by sending ARTIQ DRTIO commands over the crate backplane (MCH Fabric D). It can also control additional ARTIQ peripherals via the SFP and VHDCI connectors on the front panel.
 
 Metlino can be used either as the ARTIQ master or as an ARTIQ DRTIO slave connected to the master via DRTIO. In master mode, it receives commands from the host PC via ethernet, wherein slave mode, it receives commands from the ARTIQ master via DRTIO link.
